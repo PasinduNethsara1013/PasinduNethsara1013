@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Pasindu Nethsara 👋
 
-<!--
-**PasinduNethsara1013/PasinduNethsara1013** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BSc (Hons) Information Technology Undergraduate | University of Moratuwa
 
-Here are some ideas to get you started:
+I am an Information Technology undergraduate at the University of Moratuwa with a strong passion for software development and technology. I enjoy building scalable, efficient, and user-focused applications while continuously expanding my knowledge of modern software engineering practices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tech Stack
+
+- React
+- Java
+- Spring Boot
+- PostgreSQL
+
+## 🚀 Interests
+
+- Full-Stack Development
+- Software Engineering
+- Web Application Development
+- System Design
+- Database Technologies
+
+## 🌱 Currently Learning
+
+- Advanced Spring Boot Development
+- Scalable Software Architecture
+- Modern Web Development Practices
+
+## 🎮 Beyond Coding
+
+- Gaming Enthusiast
+- Technology Explorer
+- Continuous Learner
+
+## 📫 Connect With Me
+
+**LinkedIn:** www.linkedin.com/in/pasindunethsara
+
+**GitHub:** https://github.com/PasinduNethsara1013
+
+---
+
+*"Passionate about transforming ideas into reliable, scalable, and impactful software solutions."*
